@@ -4,21 +4,6 @@ A Python-based PDF Text Extractor that reads multi-page PDF documents, extracts 
 
 ---
 
-## 📌 Project Overview
-
-This project demonstrates how to process PDF documents using Python. It can:
-
-- Read multi-page PDF files
-- Extract text from every page
-- Extract tables from PDF pages
-- Clean and preprocess extracted text
-- Save processed data into a JSON file
-- Export tables into CSV files
-- Search for words in the extracted text
-- Display the most frequent words
-
----
-
 ## 🚀 Features
 
 - 📄 Multi-page PDF reading
