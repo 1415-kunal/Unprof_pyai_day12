@@ -1,0 +1,45 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Python Environment
+.python-version
+
+# Log Files
+*.log
+
+# Output Files (Optional)
+*.tmp
+
+# Byte-compiled files
+*.pyo
+
+# Distribution
+build/
+dist/
+*.egg-info/
+
+# Cache
+.cache/
+
+# Environment Variables
+.env
